@@ -12,7 +12,7 @@
 		"lint": "oxlint --type-aware --ignore-pattern src/lib/sanity.types.ts",
 		"format": "bun fmt .",
 		"format:check": "bun fmt --check",
-		"typecheck": "tsgo --noEmit",
+		"typecheck": "bun check",
 		"typegen:extract": "cd studio && sanity schema extract --path=./schema.json --enforce-required-fields",
 		"typegen:generate": "sanity typegen generate",
 		"typegen": "bun typegen:extract && bun typegen:generate"
@@ -60,7 +60,6 @@
 		"@lingui/macro": "^5.7.0",
 		"@lingui/metro-transformer": "^5.7.0",
 		"@types/react": "~19.1.0",
-		"@typescript/native-preview": "^7.0.0-dev.20251228.1",
 		"groq": "^3.78.1",
 		"oxlint": "^1.35.0",
 		"oxlint-tsgolint": "^0.10.0",
