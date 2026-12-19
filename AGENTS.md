@@ -16,7 +16,7 @@ Package manager is bun. Use `bun` / `bunx`, never `npm`, `yarn`, `npx`.
 | ----------------------- | --------------------------------------------------- |
 | Dev server              | `bun start` (`bun ios` / `bun android` / `bun web`) |
 | Lint                    | `bun lint` (oxlint, type-aware)                     |
-| Typecheck               | `bun typecheck` (tsgo)                              |
+| Typecheck               | `bun typecheck` (bun check)                         |
 | Format                  | `bun format` / `bun format:check`                   |
 | Web production build    | `bun build:web` (outputs `dist/`)                   |
 | Regenerate Sanity types | `bun typegen`                                       |

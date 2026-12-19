@@ -23,7 +23,7 @@ bun web       # Browser
 
 ```bash
 bun lint      # Run oxlint
-bun typecheck # Run tsgo
+bun typecheck # Run bun check
 bun format    # Format with oxfmt
 ```
 
